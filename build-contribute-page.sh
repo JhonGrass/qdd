@@ -1,4 +1,4 @@
-#!/bin/bash
+j#!/bin/bash
 
 # This script creates a docs/contributing.md file (using Docusaurus content structure) with the contents from .github/CONTRIBUTING.md . The first line of CONTRIBUTING.md will be skipped, since Docusaurus will be managing the page title.
 
@@ -9,7 +9,7 @@ TMP_FILE=/tmp/page-prefix.tmp
 rm -f $TMP_FILE
 echo '---
 id: contributing
-title: Contributing
+title: Contributingdsa
 ---
 ' > $TMP_FILE
 
