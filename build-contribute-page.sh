@@ -1,4 +1,4 @@
-#!/bin/bash
+d!/bin/bash
 
 # This script creates a docs/contributing.md file (using Docusaurus content structure) with the contents from .github/CONTRIBUTING.md . The first line of CONTRIBUTING.md will be skipped, since Docusaurus will be managing the page title.
 
