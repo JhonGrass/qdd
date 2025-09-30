@@ -10,7 +10,7 @@ rm -f $TMP_FILE
 echo '---
 id: contributing
 title: Contributing
----
+---w
 ' > $TMP_FILE
 
 if [ -f "$CONTRIBUTING_SRC" ]; then
